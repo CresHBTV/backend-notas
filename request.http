@@ -1,0 +1,36 @@
+### 
+//Obtener todas las notas
+GET http://localhost:3001/notes/
+
+
+### 
+//Obtener una nota por ID
+GET http://localhost:3001/notes/6a5922d7a6cf6aad3f5453f4
+
+
+### 
+//Crear una nota
+POST http://localhost:3001/notes
+Content-Type: application/json
+
+{
+  "title": "Titulo de mi primera nota",
+  "content": "Este es el contenido de mi primera nota"
+}
+
+
+### 
+//Actualizar una nota por ID
+PUT http://localhost:3001/notes/6a5922d7a6cf6aad3f5453f4
+Content-Type: application/json
+
+{
+  "title": "Titulo hola",
+  "content": "Contenido 123"
+}
+
+
+### 
+//Eliminar una nota por ID
+DELETE http://localhost:3001/notes/6a5922d7a6cf6aad3f5453f4
+
